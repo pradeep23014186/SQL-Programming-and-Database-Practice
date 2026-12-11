@@ -1,1 +1,1 @@
-# QL-Programming-and-Database-Practice
+# SQL-Programming-and-Database-Practice
